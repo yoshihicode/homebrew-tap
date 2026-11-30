@@ -5,21 +5,21 @@
 class Myt < Formula
   desc "myt is terminal based MySQL client."
   homepage "https://github.com/yoshihicode/myt"
-  version "0.6.3"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/yoshihicode/myt/releases/download/v0.6.3/myt_darwin_amd64.tar.gz"
-      sha256 "20303c90153aede4010d3ba7dc80c2fd1eabf6879d33dcd1a0928dc14322fb02"
+      url "https://github.com/yoshihicode/myt/releases/download/v0.7.0/myt_darwin_amd64.tar.gz"
+      sha256 "b13c791eb7baa72df76e160162c4419ae265f2a556e5d81b8976c7cc6dc8f0b5"
 
       define_method(:install) do
         bin.install "myt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/yoshihicode/myt/releases/download/v0.6.3/myt_darwin_arm64.tar.gz"
-      sha256 "deb7873688eae3394d93159791004f6f12e16b3b71e2d8c286f528ea804e916f"
+      url "https://github.com/yoshihicode/myt/releases/download/v0.7.0/myt_darwin_arm64.tar.gz"
+      sha256 "fe08b4f99d3c4fba1085248f059f94dbe43b056156c6b92fad72a07b2e1e1f39"
 
       define_method(:install) do
         bin.install "myt"
@@ -29,15 +29,15 @@ class Myt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yoshihicode/myt/releases/download/v0.6.3/myt_linux_amd64.tar.gz"
-      sha256 "d2e1b735f2cdfce1d4ebd53e6784044f9245ddb7a273261f475caa4826b0b6c2"
+      url "https://github.com/yoshihicode/myt/releases/download/v0.7.0/myt_linux_amd64.tar.gz"
+      sha256 "b1c8d07603950b05a424379159396120f74ababd0eb1f2d527d1fd983bffb360"
       define_method(:install) do
         bin.install "myt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/yoshihicode/myt/releases/download/v0.6.3/myt_linux_arm64.tar.gz"
-      sha256 "4d50a1ed61c44b0c52e480e47e5e122945a52834cd5f84072a5b36587a7f50c6"
+      url "https://github.com/yoshihicode/myt/releases/download/v0.7.0/myt_linux_arm64.tar.gz"
+      sha256 "e688f7d2da9a154add8afc3c5070898a828812a8d7349c4102d1198c0cbdebd6"
       define_method(:install) do
         bin.install "myt"
       end
